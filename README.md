@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Akinkunmi 👋
 
-<!--
-**akinloluwami/akinloluwami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack software engineer and open-source enthusiast passionate about building great software.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Some projects I've been working on recently:
+
+* **[Better Secrets](https://better-secrets.xyz)**
+  A better way to manage GitHub Actions secrets.
+
+* **[FireFlow](https://fireflow.run)**
+  Create automated workflows using natural language.
+
+* **[Envii](https://envii.dev)**
+  Backup and restore your environment variables across machines.
+
+* **[OutRay](https://outray.dev)**
+  Open-source ngrok alternative.
+
+* **[FormDrop](https://formdrop.co)**
+  Super simple headless form backend.
+
+* **[PathWatch](https://github.com/akinloluwami/pathwatch)**
+  API observability and monitoring tool.
+
+* **[NotDatabase](https://www.notdatabase.com)**
+  Type-safe document database for TypeScript.
+
+___
+
+
+* **Portfolio:** [akinkunmi.dev](https://akinkunmi.dev)
+* **Twitter:** [@akinkunmi](https://twitter.com/akinkunmi)
+
+---
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=akinloluwami&theme=highcontrast)](https://git.io/streak-stats)
